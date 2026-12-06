@@ -1,0 +1,17 @@
+schema_version = "1.0.0"
+
+id = "unity_export"
+version = "1.1.0"
+
+name = "Unity Export"
+tagline = "Prepare and export assets to Unity"
+
+maintainer = "Rafael Colpani"
+
+type = "add-on"
+
+blender_version_min = "5.2.0"
+
+license = [
+    "SPDX:GPL-3.0-or-later",
+]
