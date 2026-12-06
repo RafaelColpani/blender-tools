@@ -1,7 +1,7 @@
 # Blender Tools
 
 ![Blender](https://img.shields.io/badge/Blender-5.2+-E87D0D?logo=blender&logoColor=white)
-![Python](https://img.shields.io/badge/Python%3776AB?&logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 
 A collection of Blender Python tools for Technical Art, asset preparation and game engine integration.
 
