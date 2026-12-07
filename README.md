@@ -34,6 +34,21 @@ A Blender tool for preparing and exporting assets to Unity.
 
 </details>
 
+<details>
+<summary><strong>Material Translator</strong></summary>
+
+A tool for translating Blender material properties into engine-specific configurations.
+
+**Planned features:**
+- Extract Principled BSDF properties.
+- Map Base Color, Roughness, Metallic, Alpha and Emission.
+- Convert material parameters between engines.
+- Generate JSON configuration files.
+- Support Unity and Unreal Engine.
+
+<img src="docs\images\MaterialTranslator.PNG" width="250">
+
+</details>
 
 ## Project Structure
 
